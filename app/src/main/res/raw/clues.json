@@ -1,0 +1,19 @@
+
+[
+  {
+    "id": 0,
+    "clueText": "Head to the place where OSU shows off its school spirit the hardest.",
+    "hint": "Think tailgates, crowds, and a whole lot of noise.",
+    "info": "Reser Stadium is the home of the Oregon State Beavers football team and first opened in 1953.",
+    "latitude": 44.5595,
+    "longitude": -123.2814
+  },
+  {
+    "id": 1,
+    "clueText": "Grab a bite with a nice view of downtown Corvallis from the rooftop.",
+    "hint": "Mmmm, I'm craving pizza!",
+    "info": "American Dream Pizza is a popular downtown spot with great pizza and has rooftop seating overlooking downtown Corvallis.",
+    "latitude": 44.5629,
+    "longitude": -123.2608
+  }
+]
